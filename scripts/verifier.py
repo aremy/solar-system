@@ -14,7 +14,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
-SITE = "https://aremy.github.io/solar-system-book/"
+SITE = "https://aremy.github.io/solar-system/"
 VIDES = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link",
          "meta", "source", "track", "wbr"}
 

@@ -2,7 +2,7 @@
 
 Un livre illustré, en français, pour comprendre le Soleil, les planètes, leurs lunes et les confins du Système solaire.
 
-**Lire le livre : <https://aremy.github.io/solar-system-book/>**
+**Lire le livre : <https://aremy.github.io/solar-system/>**
 
 Le bouton « Imprimer / PDF » produit une version A5. Pour conserver la couverture et les fonds colorés, activez « Graphiques d'arrière-plan » dans la fenêtre d'impression.
 
@@ -79,4 +79,4 @@ Le site est servi depuis la branche `gh-pages`, que le workflow réécrit à cha
 
 ## Crédits et licences
 
-Les images proviennent principalement de la NASA. Certaines sont sous licence CC BY ou CC BY-SA et exigent une attribution. Le détail, image par image, figure dans les [crédits du livre](https://aremy.github.io/solar-system-book/#credits).
+Les images proviennent principalement de la NASA. Certaines sont sous licence CC BY ou CC BY-SA et exigent une attribution. Le détail, image par image, figure dans les [crédits du livre](https://aremy.github.io/solar-system/#credits).
