@@ -37,6 +37,8 @@ class Livre(HTMLParser):
         if balise == "img":
             self.images.append((ligne, a))
             self.fichiers.append((ligne, a.get("src") or ""))
+        if balise == "script" and a.get("src"):
+            self.fichiers.append((ligne, a["src"]))
         if balise == "link":
             self.fichiers.append((ligne, a.get("href") or ""))
         if balise == "meta" and a.get("property") == "og:image":

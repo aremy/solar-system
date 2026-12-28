@@ -19,6 +19,7 @@
   <meta property="og:image:alt" content="Saturne et ses anneaux, vus par la sonde Cassini">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/audience.js" defer></script>
 </head>
 <body>
   <header class="toolbar">
@@ -517,9 +518,31 @@
           <li><a href="https://photojournal.jpl.nasa.gov/">NASA/JPL Photojournal</a></li>
         </ul>
         <p>Contenu de vulgarisation : les valeurs sont arrondies et susceptibles d'évoluer avec les découvertes. Les nombres de lunes sont indiqués comme ordres de grandeur, car de nouveaux satellites sont régulièrement confirmés.</p>
+        <div class="confidentialite">
+          <h2 id="confidentialite">Confidentialité et cookies</h2>
+          <p>Aucun cookie n'est déposé sans votre accord. Si vous acceptez, Google Analytics compte les visites, pour savoir quels chapitres sont lus et améliorer le livre. Pas de publicité, et refuser n'a aucune conséquence.</p>
+          <ul class="sources">
+            <li><strong>Ce qui est envoyé :</strong> les chapitres vus ou choisis dans le sommaire, l'ouverture de la fenêtre d'impression, le nom des sites sources ouverts, la durée de la visite, le type d'appareil et de navigateur, la langue, une localisation approximative et le site de provenance.</li>
+            <li><strong>Cookies :</strong> <code>_ga</code> et <code>_ga_…</code>, qui distinguent les visiteurs, pendant 13 mois au plus. Votre réponse reste dans votre navigateur et vous est redemandée après 6 mois.</li>
+            <li><strong>Destinataires :</strong> l'éditeur du site et Google Ireland Limited. Des données peuvent être traitées aux États-Unis par Google LLC (<a href="https://policies.google.com/privacy?hl=fr">règles de confidentialité de Google</a>). GitHub, qui héberge le site, reçoit votre adresse IP dans tous les cas.</li>
+            <li><strong>Vos droits :</strong> vous pouvez retirer votre accord ici à tout moment, demander l'accès à vos données ou leur effacement par <a href="https://github.com/aremy/solar-system-book/issues">la page du projet</a> (publique : n'y écrivez rien de personnel), ou saisir la <a href="https://www.cnil.fr/fr/plaintes">CNIL</a>.</li>
+          </ul>
+          <p><button type="button" id="gerer-cookies" hidden>Gérer les cookies</button></p>
+        </div>
         <p>Fin du voyage — et début de la prochaine question.</p>
       </footer>
     </main>
   </div>
+
+  <section class="cookies" id="cookies" aria-label="Choix sur la mesure d'audience" hidden>
+    <div>
+      <h2>Acceptez-vous la mesure d'audience ?</h2>
+      <p>Avec votre accord, Google Analytics dépose des cookies pour compter les visites et savoir quels chapitres sont lus. Pas de publicité. Le livre reste identique si vous refusez, et vous pouvez changer d'avis en fin d'ouvrage. <a href="#confidentialite">En savoir plus</a></p>
+    </div>
+    <div class="cookies-choix">
+      <button type="button" data-choix="non">Refuser</button>
+      <button type="button" data-choix="oui">Accepter</button>
+    </div>
+  </section>
 </body>
 </html>

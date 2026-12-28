@@ -12,6 +12,7 @@ Le bouton « Imprimer / PDF » produit une version A5. Pour conserver la couvert
 | --- | --- |
 | `index.html` | Le texte du livre, une `<section>` par chapitre |
 | `css/style.css` | La mise en page, à l'écran et à l'impression (`@media print`) |
+| `js/audience.js` | La mesure d'audience et le choix sur les cookies |
 | `images/` | Les images, redimensionnées pour la lecture |
 | `scripts/verifier.py` | Les contrôles exécutés avant chaque publication |
 | `.github/workflows/` | La publication et le contrôle mensuel des liens |
@@ -49,6 +50,28 @@ Ajoutez une `<section class="book-section" id="…">`, son entrée dans le somma
   - le nombre de lunes de Jupiter et de Saturne ;
   - l'état des missions : BepiColombo (Mercure), JUICE et Europa Clipper (Jupiter), Lucy (Troyens), Perseverance et le retour d'échantillons (Mars) ;
   - la frise « Quelques jalons ».
+
+## Mesure d'audience
+
+Google Analytics 4, seulement après accord du visiteur (`js/audience.js`, sur le modèle de `aremy/deputies`). L'identifiant est dans `ID`, en tête du fichier ; vide, il supprime la mesure et le bandeau. Hors du site publié, rien n'est envoyé : les événements se lisent dans `window.dataLayer`.
+
+| Événement | Paramètre | Déclenché quand |
+| --- | --- | --- |
+| `page_view` | aucun | le livre s'ouvre |
+| `chapitre_vu` | `chapitre` | un chapitre reste 5 secondes au milieu de l'écran |
+| `sommaire_utilise` | `chapitre` | un lien du sommaire est cliqué |
+| `lecture_complete` | aucun | 80 % des chapitres ont été vus |
+| `impression` | aucun | la fenêtre d'impression s'ouvre |
+| `source_consultee` | `site` | un lien externe est ouvert |
+
+Dans GA4, sous *Administration* :
+
+- **Dimensions personnalisées**, portée événement : `chapitre` et `site`.
+- **Événements clés** : `lecture_complete` et `impression`.
+- **Mesures améliorées** désactivées et **Google Signals** désactivé.
+- **Conservation des données** : 14 mois.
+
+Toute nouvelle donnée envoyée doit être ajoutée à la section « Confidentialité et cookies » du livre.
 
 ## GitHub Pages
 
