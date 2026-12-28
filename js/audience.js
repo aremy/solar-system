@@ -67,8 +67,8 @@
         if (document.hidden || choix !== 'oui') return
         clearInterval(minuteurs.get(target))
         vus.add(target.id)
-        evenement('chapitre_vu', { chapitre: target.id })
-        if (vus.size === Math.ceil(chapitres.length * 0.8)) evenement('lecture_complete')
+        evenement('chapter_viewed', { chapter: target.id })
+        if (vus.size === Math.ceil(chapitres.length * 0.8)) evenement('reading_completed')
       }, 5000))
     }
   }, { rootMargin: '-50% 0px -50% 0px' })
@@ -78,13 +78,13 @@
   document.addEventListener('click', (e) => {
     const a = e.target.closest?.('a[href]')
     if (choix !== 'oui' || !a) return
-    if (a.closest('.contents')) evenement('sommaire_utilise', { chapitre: a.hash.slice(1) })
+    if (a.closest('.contents')) evenement('contents_used', { chapter: a.hash.slice(1) })
     else if (a.hostname !== location.hostname) {
       e.stopImmediatePropagation()
-      evenement('source_consultee', { site: a.hostname })
+      evenement('external_link_opened', { external_site: a.hostname })
     }
   }, true)
-  addEventListener('beforeprint', () => evenement('impression'))
+  addEventListener('beforeprint', () => evenement('print_opened'))
 
   bandeau.querySelector('[data-choix="non"]').addEventListener('click', () => choisir('non'))
   bandeau.querySelector('[data-choix="oui"]').addEventListener('click', () => choisir('oui'))

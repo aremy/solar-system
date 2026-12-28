@@ -58,16 +58,16 @@ Google Analytics 4, seulement après accord du visiteur (`js/audience.js`, sur l
 | Événement | Paramètre | Déclenché quand |
 | --- | --- | --- |
 | `page_view` | aucun | le livre s'ouvre |
-| `chapitre_vu` | `chapitre` | un chapitre reste 5 secondes au milieu de l'écran |
-| `sommaire_utilise` | `chapitre` | un lien du sommaire est cliqué |
-| `lecture_complete` | aucun | 80 % des chapitres ont été vus |
-| `impression` | aucun | la fenêtre d'impression s'ouvre |
-| `source_consultee` | `site` | un lien externe est ouvert |
+| `chapter_viewed` | `chapter` | un chapitre reste 5 secondes au milieu de l'écran |
+| `contents_used` | `chapter` | un lien du sommaire est cliqué |
+| `reading_completed` | aucun | 80 % des chapitres ont été vus |
+| `print_opened` | aucun | la fenêtre d'impression s'ouvre |
+| `external_link_opened` | `external_site` | un lien externe est ouvert |
 
 Dans GA4, sous *Administration* :
 
-- **Dimensions personnalisées**, portée événement : `chapitre` et `site`.
-- **Événements clés** : `lecture_complete` et `impression`.
+- **Dimensions personnalisées**, portée événement : `chapter` et `external_site`.
+- **Événements clés** : `reading_completed` et `print_opened`.
 - **Mesures améliorées** désactivées et **Google Signals** désactivé.
 - **Conservation des données** : 14 mois.
 
