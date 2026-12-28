@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Un livre illustré pour comprendre le Soleil, les planètes, leurs lunes et les confins du Système solaire.">
+  <meta name="theme-color" content="#101522">
+  <title>Le Système solaire — Un voyage de la lumière aux confins</title>
+  <link rel="canonical" href="https://aremy.github.io/solar-system-book/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="book">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Le Système solaire — Un voyage de la lumière aux confins">
+  <meta property="og:description" content="Un livre illustré pour comprendre le Soleil, les planètes, leurs lunes et les confins du Système solaire.">
+  <meta property="og:url" content="https://aremy.github.io/solar-system-book/">
+  <meta property="og:image" content="https://aremy.github.io/solar-system-book/images/partage.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Saturne et ses anneaux, vus par la sonde Cassini">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="toolbar">
+    <div class="toolbar-title">LE SYSTÈME SOLAIRE · Un voyage de la lumière aux confins</div>
+    <button type="button" onclick="window.print()" aria-label="Imprimer ce livre ou l'enregistrer en PDF">Imprimer / PDF</button>
+  </header>
+
+  <div class="layout">
+    <nav class="contents" aria-label="Sommaire du livre">
+      <h2>Dans ce livre</h2>
+      <ol>
+        <li><a href="#ouvrir">Avant de partir</a></li>
+        <li><a href="#systeme">Le système</a></li>
+        <li><a href="#soleil">Le Soleil</a></li>
+        <li><a href="#mercure">Mercure</a></li>
+        <li><a href="#venus">Vénus</a></li>
+        <li><a href="#terre">La Terre</a></li>
+        <li><a href="#mars">Mars</a></li>
+        <li><a href="#ceinture">Astéroïdes</a></li>
+        <li><a href="#jupiter">Jupiter</a></li>
+        <li><a href="#saturne">Saturne</a></li>
+        <li><a href="#uranus">Uranus</a></li>
+        <li><a href="#neptune">Neptune</a></li>
+        <li><a href="#atmospheres">Atmosphères &amp; nuages</a></li>
+        <li><a href="#satellites">Les lunes</a></li>
+        <li><a href="#petits-mondes">Petits mondes</a></li>
+        <li><a href="#cometes">Comètes &amp; nuages</a></li>
+        <li><a href="#explorer">Explorer &amp; observer</a></li>
+        <li><a href="#idees">Pour aller plus loin</a></li>
+        <li><a href="#glossaire">Glossaire</a></li>
+        <li><a href="#credits">Crédits des images</a></li>
+      </ol>
+    </nav>
+
+    <main>
+      <section class="cover" aria-labelledby="titre-livre">
+        <div class="cover-top">
+          <p class="eyebrow">Un atlas pour comprendre notre voisinage cosmique</p>
+        </div>
+        <div>
+          <h1 id="titre-livre">Le Système solaire</h1>
+          <p class="subtitle">Un voyage de la lumière aux confins</p>
+        </div>
+        <div class="cover-bottom">
+          <span>Huit planètes, des centaines de lunes, une étoile</span>
+          <span>Édition numérique · Images NASA, ESA &amp; contributeurs</span>
+        </div>
+      </section>
+
+      <section class="book-section" id="ouvrir">
+        <span class="chapter-number">Ouverture</span>
+        <h2>Avant de partir</h2>
+        <p class="lead">Nous habitons une planète rocheuse, autour d'une étoile ordinaire, dans un système extraordinairement divers. Le parcourir, c'est aussi apprendre à changer d'échelle.</p>
+        <p>Les distances entre les planètes sont si grandes que les schémas les rapprochent presque toujours. Les images, elles, ne sont pas toutes des photographies en lumière visible : certaines sont des mosaïques assemblées, des cartes radar ou des couleurs reconstituées à partir de longueurs d'onde invisibles. Elles montrent des données réelles, mais pas toujours ce qu'un œil humain verrait.</p>
+        <p>Ce livre suit le Soleil vers l'extérieur, des mondes intérieurs aux planètes géantes, puis jusqu'aux réserves glacées des confins. Il s'attarde aussi sur les lunes, souvent aussi passionnantes que les planètes, et sur les questions qui restent ouvertes.</p>
+        <div class="note"><strong>Repère de lecture.</strong> Les distances et durées sont des valeurs moyennes, arrondies. Les saisons, l'orbite et la rotation peuvent faire varier ces chiffres. Chaque image est créditée dans sa légende, et la licence de chacune est récapitulée dans les <a href="#credits">crédits</a> en fin d'ouvrage.</div>
+        <div class="fact-grid">
+          <div class="fact"><strong>4,6 milliards</strong><span>d'années environ depuis la formation du système</span></div>
+          <div class="fact"><strong>8 min 20 s</strong><span>temps mis par la lumière du Soleil à nous parvenir</span></div>
+          <div class="fact"><strong>1 étoile</strong><span>au centre : le Soleil, qui concentre presque toute la masse</span></div>
+        </div>
+      </section>
+
+      <section class="book-section" id="systeme">
+        <span class="chapter-number">01 · Le décor</span>
+        <h2>Un système, pas une maquette</h2>
+        <p class="lead">Le Système solaire est un ensemble gravitationnel : le Soleil, huit planètes, leurs satellites, des planètes naines, des anneaux, des comètes, des astéroïdes et une multitude de petits débris.</p>
+        <p>Tout commence dans un nuage de gaz et de poussières qui s'effondre il y a environ 4,6 milliards d'années. La matière s'aplatit en disque. Au centre, la pression et la température permettent au Soleil de s'allumer; dans le disque, les grains s'assemblent en corps de plus en plus gros. Les matériaux réfractaires dominent près du jeune Soleil; les glaces survivent plus loin. Cette différence aide à expliquer la famille des planètes rocheuses intérieures et celle des géantes extérieures.</p>
+        <p>Les orbites sont elliptiques, presque dans un même plan, et les planètes tournent pour la plupart dans le même sens. Mais le système n'est pas vide entre les orbites : les distances immenses sont peuplées de poussières, de petits corps, de champs magnétiques et de vents de particules.</p>
+        <div class="orbit-diagram" role="img" aria-label="Schéma non à l'échelle de l'ordre des planètes depuis le Soleil">
+          <div class="orbit-row"><span>Soleil</span><span class="orbit-track"></span><span>centre</span></div>
+          <div class="orbit-row"><span>Mercure</span><span class="orbit-track"></span><span>0,39 UA</span></div>
+          <div class="orbit-row"><span>Vénus</span><span class="orbit-track"></span><span>0,72 UA</span></div>
+          <div class="orbit-row"><span>Terre</span><span class="orbit-track"></span><span>1 UA</span></div>
+          <div class="orbit-row"><span>Mars</span><span class="orbit-track"></span><span>1,52 UA</span></div>
+          <div class="orbit-row"><span>Jupiter</span><span class="orbit-track"></span><span>5,2 UA</span></div>
+          <div class="orbit-row"><span>Saturne</span><span class="orbit-track"></span><span>9,6 UA</span></div>
+          <div class="orbit-row"><span>Uranus</span><span class="orbit-track"></span><span>19,2 UA</span></div>
+          <div class="orbit-row"><span>Neptune</span><span class="orbit-track"></span><span>30 UA</span></div>
+        </div>
+        <p class="note"><strong>À ne pas oublier :</strong> ce diagramme montre l'ordre des orbites, pas leur échelle. Une unité astronomique (UA) correspond à la distance moyenne Terre–Soleil, environ 150 millions de kilomètres. À l'échelle, le vide entre les mondes dominerait la page.</p>
+        <h3>La famille en un coup d'œil</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Monde</th><th>Type</th><th>Distance moyenne</th><th>Une singularité</th></tr></thead>
+            <tbody>
+              <tr><td>Mercure</td><td>Rocheuse</td><td>0,39 UA</td><td>Une année en 88 jours terrestres</td></tr>
+              <tr><td>Vénus</td><td>Rocheuse</td><td>0,72 UA</td><td>Surface proche de 465 °C</td></tr>
+              <tr><td>Terre</td><td>Rocheuse</td><td>1 UA</td><td>Eau liquide stable à la surface</td></tr>
+              <tr><td>Mars</td><td>Rocheuse</td><td>1,52 UA</td><td>Le plus grand volcan connu : Olympus Mons</td></tr>
+              <tr><td>Jupiter</td><td>Géante gazeuse</td><td>5,2 UA</td><td>La Grande Tache rouge, tempête durable</td></tr>
+              <tr><td>Saturne</td><td>Géante gazeuse</td><td>9,6 UA</td><td>Un vaste système d'anneaux glacés</td></tr>
+              <tr><td>Uranus</td><td>Géante glacée</td><td>19,2 UA</td><td>Rotation presque couchée sur son orbite</td></tr>
+              <tr><td>Neptune</td><td>Géante glacée</td><td>30 UA</td><td>Des vents parmi les plus rapides observés</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>La frontière entre « gazeuse » et « glacée » décrit surtout la composition de l'intérieur : Jupiter et Saturne sont dominées par l'hydrogène et l'hélium; Uranus et Neptune contiennent une plus grande proportion de composés comme l'eau, l'ammoniac et le méthane. Les appeler « glacées » ne signifie pas que leurs nuages soient de la glace ordinaire.</p>
+      </section>
+
+      <section class="book-section chapter" id="soleil">
+        <span class="chapter-number">02 · Notre étoile</span>
+        <h2>Le Soleil, moteur du système</h2>
+        <figure class="image-figure planet-hero">
+          <img src="images/soleil-sdo.jpg" alt="Le Soleil observé dans l'ultraviolet extrême par le Solar Dynamics Observatory, avec des régions actives brillantes" width="1600" height="1600" loading="lazy">
+          <figcaption>Le Soleil observé le 10 septembre 2025 par le Solar Dynamics Observatory, dans l'ultraviolet extrême (171 Å), qui révèle les boucles magnétiques de la couronne. Les couleurs sont attribuées à une longueur d'onde invisible : ce n'est pas ce que verrait l'œil. Crédit : NASA/GSFC/SDO. <a href="https://images.nasa.gov/details/PIA26681">Fiche NASA PIA26681</a>.</figcaption>
+        </figure>
+        <p>Le Soleil est une étoile de séquence principale : dans son cœur, la fusion transforme l'hydrogène en hélium et libère l'énergie qui alimente sa lumière. Il représente plus de 99,8 % de la masse du système solaire. Sa gravité maintient les planètes en orbite; son rayonnement fournit l'énergie qui façonne leurs atmosphères et leurs climats.</p>
+        <p>Sa surface visible, la photosphère, avoisine 5 500 °C. Au-dessus se trouvent une atmosphère ténue et la couronne, beaucoup plus chaude, visible lors d'une éclipse totale ou étudiée par des instruments spécialisés. Taches, éruptions et éjections de matière coronale témoignent d'un champ magnétique en perpétuelle évolution.</p>
+        <div class="fact-grid">
+          <div class="fact"><strong>1,39 million km</strong><span>diamètre approximatif</span></div>
+          <div class="fact"><strong>~4,6 milliards</strong><span>d'années d'existence</span></div>
+          <div class="fact"><strong>~11 ans</strong><span>durée moyenne d'un cycle d'activité magnétique</span></div>
+        </div>
+        <div class="note"><strong>Météo spatiale.</strong> Une éruption solaire n'est pas une explosion qui souffle l'espace comme dans un film. Elle peut toutefois perturber les communications radio, les satellites, les réseaux électriques et exposer les astronautes à des particules énergétiques.</div>
+      </section>
+
+      <section class="book-section chapter" id="mercure">
+        <span class="chapter-number">03 · Monde tellurique</span>
+        <h2>Mercure, le monde des extrêmes</h2>
+        <figure class="image-figure planet-hero">
+          <img src="images/mercure-messenger.jpg" alt="Globe entier de Mercure, gris et criblé de cratères, cartographié par la sonde MESSENGER" width="1600" height="1600" loading="lazy">
+          <figcaption>Mercure en entier, mosaïque globale assemblée à partir des images de la sonde MESSENGER (2011–2015). Les rayons clairs partent de cratères d'impact récents. Crédit : NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington. <a href="https://images.nasa.gov/details/PIA15162">Fiche NASA PIA15162</a>.</figcaption>
+        </figure>
+        <p>La planète la plus proche du Soleil est aussi la plus petite. Sa surface criblée de cratères conserve la mémoire des impacts anciens, comme celle de la Lune. Pourtant, Mercure n'est pas un simple caillou : son noyau métallique est étonnamment volumineux et elle possède un champ magnétique global, plus faible que celui de la Terre.</p>
+        <p>Mercure ne dispose que d'une exosphère extrêmement ténue; la chaleur ne s'y répartit donc pas efficacement. Les températures varient fortement entre le jour et la nuit. Dans des cratères polaires plongés dans l'ombre permanente, des dépôts de glace d'eau ont été détectés malgré la proximité du Soleil.</p>
+        <div class="fact-grid">
+          <div class="fact"><strong>88 jours</strong><span>pour faire le tour du Soleil</span></div>
+          <div class="fact"><strong>59 jours</strong><span>pour tourner une fois sur elle-même</span></div>
+          <div class="fact"><strong>~58 millions km</strong><span>distance moyenne au Soleil</span></div>
+        </div>
+        <p>La sonde MESSENGER a orbité autour de Mercure de 2011 à 2015 et cartographié sa surface. La mission européenne et japonaise BepiColombo, dont la mise en orbite autour de Mercure était programmée pour fin 2026, doit compléter cette exploration avec deux orbiteurs scientifiques.</p>
+      </section>
+
+      <section class="book-section chapter" id="venus">
+        <span class="chapter-number">04 · Monde tellurique</span>
+        <h2>Vénus, la beauté trompeuse</h2>
+        <div class="figure-pair">
+          <figure class="image-figure">
+            <img src="images/venus-mariner10.jpg" alt="Vénus entièrement couverte de nuages crème, photographiée par Mariner 10" width="967" height="1050" loading="lazy">
+            <figcaption>Ce que l'on verrait : un globe de nuages. Image de Mariner 10 (février 1974), retraitée en 2020, contraste accentué pour faire ressortir les nuages. Crédit : NASA/JPL-Caltech. <a href="https://images.nasa.gov/details/PIA23791">Fiche NASA PIA23791</a>.</figcaption>
+          </figure>
+          <figure class="image-figure">
+            <img src="images/venus-magellan.jpg" alt="Surface de Vénus révélée par radar, en teintes orangées, avec plaines de lave et reliefs" width="1600" height="1600" loading="lazy">
+            <figcaption>Ce que révèle le radar : la surface sous les nuages, cartographiée par Magellan (1990–1994). Couleurs simulées, inspirées des images des atterrisseurs Venera. Crédit : NASA/JPL. <a href="https://images.nasa.gov/details/PIA00104">Fiche NASA PIA00104</a>.</figcaption>
+          </figure>
+        </div>
+        <p>Presque de la taille de la Terre, Vénus est enveloppée de nuages épais d'acide sulfurique. Sous cette couverture, une atmosphère dominée par le dioxyde de carbone maintient une pression écrasante et une température moyenne proche de 465 °C : la surface de Vénus est plus chaude que celle de Mercure, pourtant plus proche du Soleil.</p>
+        <p>Cet enfer est lié à un effet de serre extrême. Les sondes soviétiques Venera ont transmis les premières images depuis la surface; l'orbiteur Magellan a ensuite révélé, par radar, des volcans, des plaines de lave et des terrains déformés. L'activité volcanique actuelle reste un sujet de recherche.</p>
+        <div class="fact-grid">
+          <div class="fact"><strong>225 jours</strong><span>année vénusienne</span></div>
+          <div class="fact"><strong>243 jours</strong><span>rotation rétrograde, plus longue que son année</span></div>
+          <div class="fact"><strong>~92 fois</strong><span>la pression atmosphérique terrestre au sol</span></div>
+        </div>
+        <p>Vénus tourne lentement en sens rétrograde. Depuis sa surface, le Soleil se lèverait à l'ouest. Ses nuages supérieurs, eux, filent autour du globe en quelques jours : la circulation atmosphérique est bien plus rapide que la rotation du sol.</p>
+      </section>
+
+      <section class="book-section chapter" id="terre">
+        <span class="chapter-number">05 · Monde tellurique</span>
+        <h2>La Terre, un équilibre rare</h2>
+        <figure class="image-figure planet-hero">
+          <img src="images/terre-apollo17.jpg" alt="La Terre entière éclairée, avec l'Afrique, la péninsule Arabique et la calotte antarctique sous les nuages" width="1583" height="1600" loading="lazy">
+          <figcaption>« La Bille bleue » : la Terre photographiée par l'équipage d'Apollo 17 le 7 décembre 1972, à environ 29 000 km, en route vers la Lune. On y voit l'Afrique, la péninsule Arabique et la calotte antarctique. C'est l'une des photographies les plus reproduites de l'histoire. Crédit : NASA. <a href="https://images.nasa.gov/details/as17-148-22727">Fiche NASA AS17-148-22727</a>.</figcaption>
+        </figure>
+        <p>La Terre est la seule planète connue à héberger la vie. Son eau liquide, son atmosphère, sa tectonique et son champ magnétique participent à des cycles qui modèrent le climat et recyclent une partie des éléments essentiels. Aucun de ces facteurs, pris isolément, n'explique toute son habitabilité.</p>
+        <p>Notre planète n'est pas un globe immuable : les plaques tectoniques déplacent continents et océans; les volcans et l'érosion transforment les reliefs; le vivant modifie l'atmosphère. La Lune stabilise en partie l'inclinaison terrestre et façonne les marées, sans être l'unique condition de notre existence.</p>
+        <div class="fact-grid">
+          <div class="fact"><strong>12 742 km</strong><span>diamètre moyen</span></div>
+          <div class="fact"><strong>71 %</strong><span>de la surface couverte par les océans</span></div>
+          <div class="fact"><strong>23,4°</strong><span>inclinaison de l'axe, à l'origine des saisons</span></div>
+        </div>
+        <div class="pullquote">Nous ne sommes pas les spectateurs du système : nous sommes faits de sa matière et dépendons de son étoile.</div>
+        <p>La Terre est aussi un observatoire privilégié. En étudiant les atmosphères et les paysages des autres mondes, nous apprenons à mieux lire notre propre climat et à préciser ce qui rend une planète habitable.</p>
+      </section>
+
+      <section class="book-section chapter" id="mars">
+        <span class="chapter-number">06 · Monde tellurique</span>
+        <h2>Mars, terrain d'enquête</h2>
+        <figure class="image-figure planet-hero">
+          <img src="images/mars-viking.jpg" alt="Globe de Mars orangé, avec la calotte polaire nord et le canyon Valles Marineris" width="1600" height="1600" loading="lazy">
+          <figcaption>Mars en couleurs proches du naturel, mosaïque d'images des orbiteurs Viking (1976–1980). La grande cicatrice horizontale est Valles Marineris, un système de canyons long de plus de 4 000 km; la calotte polaire nord apparaît en haut. Crédit : NASA/JPL/USGS. <a href="https://images.nasa.gov/details/PIA00407">Fiche NASA PIA00407</a>.</figcaption>
+        </figure>
+        <p>Mars est un désert froid, riche en oxyde de fer, avec des calottes polaires et une atmosphère ténue dominée par le dioxyde de carbone. Les vallées, deltas et minéraux observés par les orbiteurs et les rovers indiquent qu'il y a eu de l'eau liquide à sa surface dans le passé.</p>
+        <p>Curiosity explore le cratère Gale; Perseverance étudie le cratère Jezero et collecte des échantillons en vue d'un éventuel retour sur Terre. Les robots ne cherchent pas une vie martienne actuelle : ils évaluent l'habitabilité ancienne et recherchent des traces biologiques possibles, qui exigeraient de multiples vérifications.</p>
+        <figure class="image-figure">
+          <img src="images/mars-curiosity.jpg" alt="Autoportrait du rover Curiosity sur le site de forage Hutton, dans le paysage martien" width="1920" height="1216" loading="lazy">
+          <figcaption>Curiosity au site de forage Hutton, dans le cratère Gale, le 26 février 2020. Autoportrait assemblé à partir de plusieurs images; le bras qui tenait la caméra en est effacé. Crédit : NASA/JPL-Caltech/MSSS. <a href="https://images.nasa.gov/details/PIA23624">Fiche NASA PIA23624</a>.</figcaption>
+        </figure>
+        <div class="fact-grid">
+          <div class="fact"><strong>24 h 37 min</strong><span>durée d'un jour martien, ou sol</span></div>
+          <div class="fact"><strong>687 jours</strong><span>année martienne</span></div>
+          <div class="fact"><strong>22,5 km</strong><span>hauteur approximative d'Olympus Mons</span></div>
+        </div>
+        <p>Les deux petites lunes, Phobos et Déimos, sont probablement des astéroïdes capturés ou des débris d'impact. Phobos se rapproche lentement de Mars; à très long terme, il pourrait se fragmenter et former un anneau temporaire.</p>
+        <div class="note"><strong>Une nuance importante.</strong> « Il y a eu de l'eau » ne signifie ni « Mars était une deuxième Terre », ni « une vie y a existé ». Les indices géologiques décrivent des environnements anciens; l'existence passée d'organismes reste à établir.</div>
+      </section>
+
+      <section class="book-section" id="ceinture">
+        <span class="chapter-number">07 · Le terrain entre Mars et Jupiter</span>
+        <h2>La ceinture d'astéroïdes</h2>
+        <p class="lead">Entre Mars et Jupiter, une population de petits mondes rocheux orbite autour du Soleil. Ce n'est pas un mur de rochers, mais un vaste espace peu dense.</p>
+        <p>Les astéroïdes sont des témoins des premières étapes de formation des planètes. La gravité de Jupiter a probablement empêché cette région de s'assembler en une planète unique. Les collisions ont fragmenté certains corps, et les résonances orbitales ont sculpté la ceinture au fil du temps.</p>
+        <figure class="image-figure planet-hero">
+          <img src="images/ceres-dawn.jpg" alt="Planète naine Cérès, grise et cratérisée, avec des taches très brillantes au centre du cratère Occator" width="1600" height="1600" loading="lazy">
+          <figcaption>Cérès vue par la sonde Dawn depuis son orbite basse (environ 385 km d'altitude). Au centre, les taches brillantes du cratère Occator sont des dépôts de sels, laissés par une saumure remontée de l'intérieur. Crédit : NASA/JPL-Caltech/UCLA/MPS/DLR/IDA. <a href="https://images.nasa.gov/details/PIA21906">Fiche NASA PIA21906</a>.</figcaption>
+        </figure>
+        <p>Cérès, le plus gros objet de la ceinture, est classée planète naine. La mission Dawn a révélé des dépôts brillants de sels et une géologie plus complexe qu'attendu. Vesta, un autre grand corps, possède des terrains très anciens et une vaste cicatrice d'impact.</p>
+        <div class="columns">
+          <div><h4>Les astéroïdes</h4><p>Corps surtout rocheux ou métalliques, allant de petits blocs aux mondes de plusieurs centaines de kilomètres. Certains passent près de la Terre; leurs orbites sont suivies pour évaluer le risque d'impact.</p></div>
+          <div><h4>Les Troyens</h4><p>Groupes d'astéroïdes qui partagent l'orbite de Jupiter autour de deux régions de stabilité gravitationnelle. La mission Lucy les étudie pour éclairer l'histoire du système.</p></div>
+        </div>
+        <div class="note"><strong>Dans les films, tout semble proche.</strong> En réalité, les engins spatiaux traversent généralement la ceinture sans esquiver de rochers : les objets sont séparés par des distances considérables.</div>
+      </section>
+
+      <section class="book-section chapter" id="jupiter">
+        <span class="chapter-number">08 · Géante gazeuse</span>
+        <h2>Jupiter, le monde des tempêtes</h2>
+        <figure class="image-figure planet-hero">
+          <img src="images/jupiter-juno.jpg" alt="Jupiter avec ses bandes nuageuses, ses tourbillons blancs et la Grande Tache rouge" width="1576" height="1497" loading="lazy">
+          <figcaption>« Jupiter Marble » : la planète vue par la caméra JunoCam de la sonde Juno le 12 février 2019, Grande Tache rouge en haut à droite. Couleurs et contraste accentués. Crédit : NASA/JPL-Caltech/SwRI/MSSS, traitement d'image Kevin M. Gill (CC BY). <a href="https://images.nasa.gov/details/PIA22946">Fiche NASA PIA22946</a>.</figcaption>
+        </figure>
+        <p>Jupiter est la planète la plus massive du système. Elle n'a pas de surface solide où se poser : ses couches nuageuses plongent vers des régions où la pression et la température deviennent extrêmes. L'atmosphère forme des bandes et des tourbillons dont les vents circulent à des vitesses élevées.</p>
+        <p>La Grande Tache rouge est une gigantesque tempête observée depuis des siècles, dont la taille et la forme ont varié. Les mesures de la sonde Juno révèlent aussi la structure de l'intérieur, les pôles magnétisés et la profondeur des cyclones.</p>
+        <figure class="image-figure">
+          <img src="images/jupiter-juno-sud.jpg" alt="Nuages tourbillonnants dans l'hémisphère sud de Jupiter, photographiés par Juno" width="2000" height="1238" loading="lazy">
+          <figcaption>Les nuages de l'hémisphère sud de Jupiter, vus par JunoCam en mai 2018 alors que la sonde s'éloignait de la planète. Couleurs accentuées. Crédit : NASA/JPL-Caltech/SwRI/MSSS, traitement d'image Kevin M. Gill (CC BY). <a href="https://images.nasa.gov/details/PIA22425">Fiche NASA PIA22425</a>.</figcaption>
+        </figure>
+        <div class="fact-grid">
+          <div class="fact"><strong>~11,9 ans</strong><span>pour orbiter autour du Soleil</span></div>
+          <div class="fact"><strong>~10 h</strong><span>rotation rapide, un jour jovien</span></div>
+          <div class="fact"><strong>Près de 100</strong><span>lunes connues; le décompte évolue</span></div>
+        </div>
+        <p>Jupiter est entourée d'anneaux très ténus. Elle possède une magnétosphère immense, qui piège des particules énergétiques et rend l'environnement dangereux pour les engins. Ses lunes forment un système presque planétaire à elles seules : Io est volcanique, Europe abrite probablement un océan sous sa glace, Ganymède possède un champ magnétique, et Callisto conserve un paysage criblé d'impacts.</p>
+        <p>La sonde européenne JUICE et la mission NASA Europa Clipper sont en route pour étudier plusieurs lunes glacées. Elles ne cherchent pas directement des organismes, mais les conditions qui pourraient rendre certains océans habitables.</p>
+      </section>
+
+      <section class="book-section chapter" id="saturne">
+        <span class="chapter-number">09 · Géante gazeuse</span>
+        <h2>Saturne, un monde d'anneaux</h2>
+        <figure class="image-figure wide">
+          <img src="images/saturne-cassini.jpg" alt="Saturne et son système d'anneaux en couleurs naturelles, l'ombre de la planète projetée sur les anneaux" width="2000" height="884" loading="lazy">
+          <figcaption>Saturne en couleurs naturelles : mosaïque de 126 images prises par Cassini le 6 octobre 2004, à 6,3 millions de kilomètres. L'ombre de la planète se projette sur les anneaux. Crédit : NASA/JPL/Space Science Institute. <a href="https://images.nasa.gov/details/PIA06193">Fiche NASA PIA06193</a>.</figcaption>
+        </figure>
+        <p>Les anneaux de Saturne sont faits d'innombrables fragments de glace et de poussière, depuis des grains jusqu'à des blocs de plusieurs mètres. Ils sont remarquablement minces à l'échelle de leur largeur et sculptés par les résonances avec les lunes voisines.</p>
+        <p>La mission Cassini a passé treize ans dans le système saturnien. Son atterrisseur Huygens s'est posé sur Titan, révélant un paysage traversé par des chenaux. Cassini a découvert des panaches d'eau et de matière glacée émis par Encelade, un indice fort d'un océan souterrain.</p>
+        <div class="fact-grid">
+          <div class="fact"><strong>~29,5 ans</strong><span>pour faire le tour du Soleil</span></div>
+          <div class="fact"><strong>~10 h 33</strong><span>rotation approximative de Saturne</span></div>
+          <div class="fact"><strong>Plus de 270</strong><span>lunes connues; les catalogues évoluent</span></div>
+        </div>
+        <p>Saturne est moins dense que l'eau, mais l'image d'une planète flottant dans une baignoire est une expérience de pensée : aucune baignoire assez grande n'existe, et la planète n'a pas de surface solide. Son satellite Titan possède des lacs de méthane et d'éthane liquides; Encelade, des geysers issus de son océan interne.</p>
+        <figure class="image-figure wide">
+          <img src="images/saturne-contre-jour.jpg" alt="Saturne à contre-jour, ses anneaux illuminés par le Soleil caché derrière la planète" width="1920" height="746" loading="lazy">
+          <figcaption>« Le jour où la Terre a souri » : le 19 juillet 2013, Cassini, plongée dans l'ombre de Saturne, photographie la planète à contre-jour. Le Soleil éclipsé fait briller les anneaux ténus, et la Terre apparaît, à 1,4 milliard de kilomètres, comme un minuscule point pâle. Crédit : NASA/JPL-Caltech/Space Science Institute. <a href="https://images.nasa.gov/details/PIA17172">Fiche NASA PIA17172</a>.</figcaption>
+        </figure>
+      </section>
+
+      <section class="book-section chapter" id="uranus">
+        <span class="chapter-number">10 · Géante glacée</span>
+        <h2>Uranus, couchée sur son orbite</h2>
+        <div class="figure-pair">
+          <figure class="image-figure">
+            <img src="images/uranus-voyager.jpg" alt="Uranus, globe bleu-vert pâle presque sans détails, vue par Voyager 2" width="1400" height="1370" loading="lazy">
+            <figcaption>En lumière visible : Uranus vue par Voyager 2 en 1986, un globe bleu-vert presque uniforme. Crédit : NASA/JPL-Caltech. <a href="https://images.nasa.gov/details/PIA18182">Fiche NASA PIA18182</a>.</figcaption>
+          </figure>
+          <figure class="image-figure">
+            <img src="images/uranus-webb.jpg" alt="Uranus en infrarouge avec ses anneaux brillants et sa calotte polaire, vue par le télescope James Webb" width="1268" height="1268" loading="lazy">
+            <figcaption>En infrarouge : le télescope James Webb (février 2023) révèle les anneaux, la calotte polaire brillante et des tempêtes. Couleurs attribuées à des longueurs d'onde invisibles. Crédit : NASA, ESA, CSA, STScI; traitement J. DePasquale (STScI). Licence CC BY 4.0. <a href="https://esawebb.org/images/weic2310a/">Fiche ESA/Webb weic2310a</a>.</figcaption>
+          </figure>
+        </div>
+        <p>Uranus tourne sur un axe incliné d'environ 98 degrés : elle semble rouler sur le côté autour du Soleil. Cette orientation produit des saisons extrêmes; chaque pôle connaît des décennies de lumière, puis des décennies de nuit.</p>
+        <p>Sa couleur bleu-vert vient du méthane atmosphérique qui absorbe une partie de la lumière rouge. Sous les nuages visibles, l'intérieur est probablement un mélange dense de fluides riches en eau, ammoniac et méthane, entourant un noyau rocheux. Uranus possède des anneaux sombres et de nombreuses lunes, dont plusieurs portent des noms de personnages de Shakespeare et d'Alexander Pope.</p>
+        <div class="fact-grid">
+          <div class="fact"><strong>~84 ans</strong><span>une année uranienne</span></div>
+          <div class="fact"><strong>~17 h</strong><span>rotation rétrograde approximative</span></div>
+          <div class="fact"><strong>98°</strong><span>inclinaison de l'axe de rotation</span></div>
+        </div>
+        <p>Voyager 2 reste le seul engin à avoir survolé Uranus, en 1986. Les observations télescopiques, les données de Hubble puis celles du télescope James Webb ont depuis révélé des changements saisonniers. Une nouvelle mission dédiée permettrait d'en comprendre l'atmosphère, les anneaux et le champ magnétique inhabituel.</p>
+      </section>
+
+      <section class="book-section chapter" id="neptune">
+        <span class="chapter-number">11 · Géante glacée</span>
+        <h2>Neptune, à la frontière connue</h2>
+        <figure class="image-figure planet-hero">
+          <img src="images/neptune-voyager.jpg" alt="Neptune d'un bleu profond, avec la Grande Tache sombre et des nuages blancs, vue par Voyager 2" width="1600" height="1575" loading="lazy">
+          <figcaption>Neptune photographiée par Voyager 2 en août 1989, quatre jours avant son passage au plus près. Au centre, la Grande Tache sombre et ses nuages blancs d'altitude. Le bleu profond est accentué par le traitement : en réalité, Neptune est d'un bleu-vert plus pâle, proche de celui d'Uranus. Crédit : NASA/JPL. <a href="https://images.nasa.gov/details/PIA01492">Fiche NASA PIA01492</a>.</figcaption>
+        </figure>
+        <p>Neptune est la planète majeure la plus éloignée du Soleil. Sa découverte, en 1846, est un remarquable épisode de mécanique céleste : des irrégularités dans l'orbite d'Uranus ont conduit à calculer la position d'une planète encore inconnue, ensuite observée au télescope.</p>
+        <p>Son atmosphère bleue abrite des vents violents, des nuages de méthane et des tempêtes qui apparaissent puis se dissipent. À cette distance, le Soleil est une étoile très brillante, et une année neptunienne dure près de 165 années terrestres.</p>
+        <div class="fact-grid">
+          <div class="fact"><strong>~165 ans</strong><span>année neptunienne</span></div>
+          <div class="fact"><strong>~16 h</strong><span>rotation approximative</span></div>
+          <div class="fact"><strong>~30 UA</strong><span>distance moyenne du Soleil</span></div>
+        </div>
+        <p>La grande lune Triton suit une orbite rétrograde, ce qui suggère qu'elle a été capturée. Voyager 2 a observé sur Triton des panaches et une surface gelée d'azote. La planète et ses lunes n'ont été visitées de près qu'une fois : par Voyager 2, en 1989.</p>
+      </section>
+
+      <section class="book-section" id="atmospheres">
+        <span class="chapter-number">12 · Ciels planétaires</span>
+        <h2>Atmosphères, brumes &amp; nuages</h2>
+        <p class="lead">Un nuage n'est pas toujours fait de gouttelettes d'eau. D'un monde à l'autre, ses particules peuvent être des cristaux, des poussières ou des gouttes d'acide; parfois, plusieurs couches se cachent sous la première.</p>
+        <p>Une atmosphère agit comme couverture thermique, filtre contre les rayonnements et milieu de circulation. Sa pression, sa composition et sa gravité déterminent si les gaz restent liés à la planète. Sur les géantes, il n'existe pas de surface solide nette : les nuages visibles flottent au sommet d'une enveloppe qui s'épaissit progressivement vers l'intérieur.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Monde</th><th>Ce que l'on trouve dans le ciel</th><th>Ce que cela nous apprend</th></tr></thead>
+            <tbody>
+              <tr><td>Terre</td><td>Nuages d'eau liquide et de glace; atmosphère surtout d'azote et d'oxygène</td><td>Le cycle de l'eau redistribue chaleur et humidité; la météo se joue surtout dans la troposphère.</td></tr>
+              <tr><td>Vénus</td><td>Épais nuages et brumes d'acide sulfurique dans une atmosphère de dioxyde de carbone</td><td>Les nuages réfléchissent beaucoup de lumière, mais l'effet de serre de l'atmosphère rend le sol brûlant.</td></tr>
+              <tr><td>Mars</td><td>Voiles de glace d'eau, brumes et tempêtes de poussière</td><td>L'atmosphère, très ténue, ne retient pas bien la chaleur; la poussière peut envelopper une grande partie du globe.</td></tr>
+              <tr><td>Jupiter &amp; Saturne</td><td>Bandes de nuages; composés d'ammoniac, d'hydrosulfure d'ammonium et d'eau à différentes profondeurs</td><td>Les variations de température et les vents organisent les bandes, les tourbillons et les orages durables.</td></tr>
+              <tr><td>Uranus &amp; Neptune</td><td>Méthane et brumes dans les couches visibles; nuages plus profonds encore difficiles à sonder</td><td>Le méthane absorbe une partie de la lumière rouge et contribue à leurs teintes bleues.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Des nuages qui cachent autant qu'ils révèlent</h3>
+        <p>Sur Vénus, la lumière visible ne montre pas le sol : les cartes de surface sont obtenues par radar depuis l'orbite. Sur Jupiter, les nuages forment des ceintures et des zones parcourues par des jets atmosphériques opposés. Les images en infrarouge sondent parfois des niveaux différents de ceux que voit une caméra ordinaire.</p>
+        <p>Les saisons, la rotation et la chaleur interne jouent un rôle variable selon les planètes. Les géantes continuent d'émettre de la chaleur qu'elles ont emmagasinée pendant leur formation; leurs atmosphères ne sont donc pas simplement chauffées par le Soleil. Des brumes existent aussi loin du Soleil, et des tempêtes de poussière peuvent transformer le ciel martien.</p>
+        <div class="note"><strong>À retenir.</strong> Une couleur d'image peut être naturelle, accentuée ou traduite depuis une mesure invisible. Les légendes précisent le traitement lorsqu'il est connu; une image scientifique n'est pas forcément une vue « à l'œil nu ».</div>
+      </section>
+
+      <section class="book-section" id="satellites">
+        <span class="chapter-number">13 · Des mondes autour des mondes</span>
+        <h2>Les lunes : mondes à part entière</h2>
+        <p class="lead">Certaines lunes ont une atmosphère, des volcans, des océans ou des rivières. Le mot « satellite » ne veut pas dire petit, inerte ou secondaire.</p>
+        <p>La Lune terrestre règle les marées et garde les traces de la formation violente de son système. Ailleurs, la variété s'élargit : la chaleur de marée peut alimenter des volcans ou maintenir de l'eau liquide sous une croûte glacée. Elle naît des déformations répétées qu'impose la gravité d'une planète, parfois renforcées par les interactions entre lunes voisines.</p>
+        <figure class="image-figure planet-hero">
+          <img src="images/lune-galileo.jpg" alt="La Lune pleine, avec ses mers sombres et ses hautes terres claires" width="1000" height="1000" loading="lazy">
+          <figcaption>Notre Lune photographiée par la sonde Galileo en décembre 1992, en route vers Jupiter. Les « mers » sombres sont d'anciennes coulées de lave; les régions claires, des hautes terres plus anciennes et très cratérisées; en bas, le cratère Tycho et ses rayons clairs. Crédit : NASA/JPL/USGS. <a href="https://images.nasa.gov/details/PIA00405">Fiche NASA PIA00405</a>.</figcaption>
+        </figure>
+        <div class="columns moon-grid">
+          <div class="moon-card"><img src="images/lune-io.jpg" alt="Io, globe jaune et orangé parsemé de taches volcaniques sombres" width="900" height="900" loading="lazy"><h4>Io — volcanisme actif</h4><p>La lune de Jupiter est le corps le plus volcanique connu. Les forces de marée déforment son intérieur et alimentent des éruptions de soufre et de silicates.</p><p class="credit">Galileo, couleurs proches du naturel. NASA/JPL/University of Arizona. <a href="https://images.nasa.gov/details/PIA02308">PIA02308</a></p></div>
+          <div class="moon-card"><img src="images/lune-europe.jpg" alt="Surface glacée d'Europe, rayée de longues fractures brun-rouge" width="900" height="665" loading="lazy"><h4>Europe — océan sous la glace</h4><p>Un océan salé profond semble se trouver sous sa croûte. La chimie, l'énergie disponible et les échanges entre l'océan et la surface restent des questions centrales.</p><p class="credit">Galileo, images retraitées en 2014, couleurs accentuées. NASA/JPL-Caltech/SETI Institute. <a href="https://images.nasa.gov/details/PIA19048">PIA19048</a></p></div>
+          <div class="moon-card"><img src="images/lune-ganymede.jpg" alt="Ganymède en noir et blanc, avec terrains sombres et sillons clairs" width="579" height="900" loading="lazy"><h4>Ganymède — une lune magnétique</h4><p>La plus grande lune du système solaire est plus vaste que Mercure. Elle possède son propre champ magnétique et pourrait aussi cacher un océan souterrain.</p><p class="credit">JunoCam, survol du 7 juin 2021, filtre vert. NASA/JPL-Caltech/SwRI/MSSS. <a href="https://images.nasa.gov/details/PIA24681">PIA24681</a></p></div>
+          <div class="moon-card"><img src="images/lune-titan.jpg" alt="Titan en infrarouge, avec régions sombres et claires visibles sous la brume" width="900" height="900" loading="lazy"><h4>Titan — un cycle liquide inattendu</h4><p>La seule lune dotée d'une atmosphère dense possède des rivières et des lacs de méthane et d'éthane. Sa surface est froide, mais sa chimie organique riche.</p><p class="credit">Cassini (VIMS), 2015, infrarouge : l'instrument perce la brume orangée qui cache le sol en lumière visible. NASA/JPL/University of Arizona/University of Idaho. <a href="https://images.nasa.gov/details/PIA20016">PIA20016</a></p></div>
+          <div class="moon-card"><img src="images/lune-encelade.jpg" alt="Encelade à contre-jour, avec des panaches de glace jaillissant du pôle sud" width="900" height="762" loading="lazy"><h4>Encelade — une mer en éruption</h4><p>Des panaches jaillissent de fissures au pôle sud et alimentent l'anneau E de Saturne. Leur composition révèle de l'eau et des molécules intéressantes pour l'astrobiologie.</p><p class="credit">Cassini, 2005 : les panaches, éclairés à contre-jour. NASA/JPL/Space Science Institute. <a href="https://images.nasa.gov/details/PIA07758">PIA07758</a></p></div>
+          <div class="moon-card"><img src="images/lune-triton.jpg" alt="Triton, avec sa calotte polaire rosée et ses terrains glacés" width="900" height="700" loading="lazy"><h4>Triton — une visiteuse capturée</h4><p>Cette lune rétrograde de Neptune est probablement un ancien objet de la ceinture de Kuiper. Ses geysers d'azote et sa surface glacée intriguent encore.</p><p class="credit">Voyager 2, 1989, mosaïque globale en couleurs. NASA/JPL/USGS. <a href="https://images.nasa.gov/details/PIA00317">PIA00317</a></p></div>
+        </div>
+        <h3>La question de la vie</h3>
+        <p>La recherche de vie extraterrestre ne consiste pas à « trouver des petits hommes verts ». Les scientifiques identifient d'abord des lieux potentiellement habitables, puis cherchent des indices chimiques ou géologiques mesurables. Une molécule organique n'est pas, à elle seule, une preuve de vie : elle peut être produite par des processus non biologiques.</p>
+        <p>Sur Europe et Encelade, l'océan, les éléments chimiques et une source d'énergie sont des ingrédients possibles, mais nous ignorons si les autres conditions nécessaires à la vie y sont réunies. Titan offre une chimie très différente de celle de la Terre. À ce jour, aucune vie au-delà de la Terre n'a été détectée.</p>
+      </section>
+
+      <section class="book-section" id="petits-mondes">
+        <span class="chapter-number">14 · Au-delà des huit planètes</span>
+        <h2>Planètes naines &amp; mondes lointains</h2>
+        <figure class="image-figure planet-hero">
+          <img src="images/pluton-new-horizons.jpg" alt="Pluton avec la grande région claire en forme de cœur, Tombaugh Regio, et des terrains rougeâtres" width="1600" height="1594" loading="lazy">
+          <figcaption>Pluton photographiée par New Horizons le 14 juillet 2015, lors de son survol. Les couleurs sont accentuées pour distinguer les terrains : le « cœur » clair de Tombaugh Regio contraste avec les régions rougeâtres riches en composés organiques. Crédit : NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute. <a href="https://images.nasa.gov/details/PIA19952">Fiche NASA PIA19952</a>.</figcaption>
+        </figure>
+        <p>En 2006, l'Union astronomique internationale a défini une planète comme un corps en orbite autour du Soleil, assez massif pour prendre une forme presque ronde, et ayant « nettoyé » le voisinage de son orbite. Pluton répond aux deux premiers critères mais pas au troisième : elle partage sa zone avec d'autres objets. Elle est classée planète naine, sans que cela diminue son intérêt scientifique.</p>
+        <p>Lors de son survol de 2015, New Horizons a révélé sur Pluton des montagnes de glace d'eau, des plaines d'azote glacé et une atmosphère ténue. Sa grande région claire, Tombaugh Regio, évoque un cœur. Charon, sa lune principale, est si grande par rapport à Pluton que les deux corps orbitent autour d'un centre de masse situé entre eux.</p>
+        <h3>Un répertoire qui s'étend</h3>
+        <div class="columns">
+          <div><h4>Cérès</h4><p>Planète naine de la ceinture d'astéroïdes. Sa surface porte des dépôts de sels et témoigne d'une histoire impliquant de l'eau et de la glace.</p></div>
+          <div><h4>Éris, Hauméa, Makémaké</h4><p>Objets transneptuniens suffisamment massifs pour être classés parmi les planètes naines. Chacun possède une histoire orbitale et une surface singulière.</p></div>
+        </div>
+        <p>Les objets transneptuniens orbitent au-delà de Neptune. Plusieurs sont en résonance avec elle : Pluton, par exemple, accomplit deux révolutions autour du Soleil pendant que Neptune en réalise trois. La ceinture de Kuiper est un réservoir de petits corps glacés, vestiges de la formation planétaire.</p>
+      </section>
+
+      <section class="book-section" id="cometes">
+        <span class="chapter-number">15 · Glaces et frontières</span>
+        <h2>Comètes, ceinture de Kuiper &amp; nuage d'Oort</h2>
+        <p class="lead">Les comètes sont des archives glacées. En s'approchant du Soleil, elles libèrent gaz et poussières et deviennent visibles à des millions de kilomètres.</p>
+        <p>Une comète est un petit corps riche en glaces, poussières et composés carbonés. Quand elle se réchauffe, ses glaces se subliment et alimentent une coma diffuse, puis des queues qui s'étirent dans des directions différentes : la queue de poussière suit globalement le mouvement de la comète; celle des ions est poussée par le vent solaire et le champ magnétique. Les queues pointent globalement à l'opposé du Soleil, pas nécessairement derrière le corps.</p>
+        <figure class="image-figure planet-hero">
+          <img src="images/comete-hale-bopp.jpg" alt="La comète Hale-Bopp dans un ciel étoilé au-dessus d'un arbre, avec une queue bleue et une queue blanche" width="982" height="1280" loading="lazy">
+          <figcaption>La comète Hale-Bopp le 29 mars 1997, près de Pazin (Croatie). Ses deux queues sont bien distinctes : la queue d'ions, bleue et rectiligne, et la queue de poussière, blanche et incurvée. Photo : Philipp Salzgeber, licence <a href="https://creativecommons.org/licenses/by-sa/2.0/at/deed.fr">CC BY-SA 2.0 AT</a>, image redimensionnée. <a href="https://commons.wikimedia.org/wiki/File:Comet-Hale-Bopp-29-03-1997_hires_adj.jpg">Source : Wikimedia Commons</a>.</figcaption>
+        </figure>
+        <div class="columns">
+          <div><h4>Ceinture de Kuiper</h4><p>Région en forme de disque au-delà de Neptune, abritant des objets glacés et des planètes naines. Les orbites résonantes racontent les déplacements anciens des planètes géantes.</p></div>
+          <div><h4>Nuage d'Oort</h4><p>Réservoir sphérique hypothétique, extrêmement lointain, proposé pour expliquer l'origine de nombreuses comètes à longue période. Il n'a pas été observé directement comme une population complète.</p></div>
+        </div>
+        <p>Les deux schémas NASA ci-dessous donnent des repères complémentaires : le premier situe les grandes distances et le second représente la forme supposée du nuage d'Oort. Ce sont des illustrations scientifiques, pas des photographies ni des cartes détaillées d'objets effectivement observés.</p>
+        <figure class="image-figure wide">
+          <img src="images/voyager-distances.jpg" alt="Schéma conceptuel des distances du Système solaire, des planètes vers le nuage d'Oort, avec la trajectoire de Voyager 2" width="1920" height="1080" loading="lazy">
+          <figcaption>Distances du Système solaire et trajet de Voyager 2. Illustration conceptuelle publiée en 2018 : l'échelle est logarithmique, chaque intervalle représentant un facteur dix; la position de Voyager est un instantané de cette date, pas sa position actuelle. Crédit : NASA/JPL-Caltech. <a href="https://images.nasa.gov/details/PIA22921">Fiche NASA PIA22921</a>.</figcaption>
+        </figure>
+        <figure class="image-figure planet-hero">
+          <img src="images/nuage-oort.jpg" alt="Illustration du nuage d'Oort comme une enveloppe sphérique autour du Système solaire, avec en encart la ceinture de Kuiper" width="1800" height="1545" loading="lazy">
+          <figcaption>Représentation du nuage d'Oort comme une coquille sphérique de petits corps glacés; en encart, la ceinture de Kuiper et l'orbite de Pluton. Il s'agit d'une illustration d'un modèle scientifique : la population complète n'a pas été observée directement. Crédit : NASA. <a href="https://science.nasa.gov/solar-system/oort-cloud/">Source : NASA Science — Nuage d'Oort</a>.</figcaption>
+        </figure>
+        <p>Le Système solaire ne s'arrête pas au dernier anneau dessiné autour de Neptune. Le vent solaire creuse une bulle dans le milieu interstellaire, l'héliosphère. Les sondes Voyager l'ont franchie et voyagent désormais dans l'espace interstellaire local, mais restent très loin du nuage d'Oort supposé.</p>
+        <div class="note"><strong>Une frontière n'est pas un mur.</strong> L'héliopause marque une transition entre l'influence dominante du vent solaire et le milieu interstellaire. L'influence gravitationnelle du Soleil s'étend bien au-delà.</div>
+      </section>
+
+      <section class="book-section" id="explorer">
+        <span class="chapter-number">16 · Méthodes et missions</span>
+        <h2>Comment explorer sans y aller ?</h2>
+        <p>Les planétologues combinent des mesures complémentaires. Les caméras montrent les paysages; le radar traverse certains nuages; les spectromètres identifient les minéraux et les gaz; les altimètres mesurent le relief; les expériences radio sondent la gravité et les atmosphères. Un atterrisseur analyse directement un site, mais un orbiteur couvre de vastes régions.</p>
+        <h3>Des outils, des questions</h3>
+        <div class="columns">
+          <div><h4>Voir au-delà du visible</h4><p>Infrarouge, ultraviolet et radio révèlent des températures, des compositions et des structures invisibles à l'œil. Les images en fausses couleurs traduisent ces mesures dans une palette interprétable.</p></div>
+          <div><h4>Mesurer plutôt que deviner</h4><p>Des signaux radio peuvent révéler une atmosphère, un champ gravitationnel ou la masse d'une lune. Plusieurs instruments indépendants aident à confirmer une interprétation.</p></div>
+        </div>
+        <h3>Quelques jalons</h3>
+        <div class="timeline">
+          <p><strong>1957–1969.</strong> Spoutnik ouvre l'ère spatiale; les missions Apollo conduisent des humains sur la Lune.</p>
+          <p><strong>1970–1989.</strong> Les missions Mariner, Viking et Voyager explorent les planètes; Voyager 2 survole les géantes extérieures.</p>
+          <p><strong>1997–2017.</strong> Cassini-Huygens explore Saturne et Titan; les rovers martiens deviennent des laboratoires mobiles; New Horizons atteint Pluton.</p>
+          <p><strong>Depuis 2011.</strong> Juno étudie Jupiter; les missions Hayabusa2 et OSIRIS-REx rapportent des échantillons d'astéroïdes; de nouveaux orbiteurs et rovers poursuivent l'exploration.</p>
+        </div>
+        <h3>Regarder le ciel depuis chez soi</h3>
+        <p>À l'œil nu, les planètes les plus brillantes ressemblent à des points lumineux qui ne scintillent généralement pas autant que les étoiles. Des jumelles révèlent parfois les lunes galiléennes de Jupiter; un petit télescope montre les anneaux de Saturne et les phases de Vénus. Les cartes célestes et les éphémérides permettent de savoir où regarder. Ne jamais observer le Soleil sans filtre certifié conçu pour l'observation solaire.</p>
+      </section>
+
+      <section class="book-section" id="idees">
+        <span class="chapter-number">17 · Pour prolonger l'enquête</span>
+        <h2>Des pistes à ne pas laisser de côté</h2>
+        <p class="lead">Un panorama du système gagne à regarder au-delà des portraits de planètes. Voici des sujets qui méritent une place à part entière dans une édition enrichie.</p>
+        <div class="columns">
+          <div><h4>La météo spatiale</h4><p>Le vent solaire, les éruptions, les aurores et la protection offerte par les magnétosphères relient notre étoile aux technologies terrestres.</p></div>
+          <div><h4>Les impacts et la défense planétaire</h4><p>Les cratères gardent la trace de collisions passées. Le suivi des astéroïdes proches de la Terre et les essais de déviation comme DART rendent le sujet très concret.</p></div>
+          <div><h4>La naissance et la migration des planètes</h4><p>Les planètes n'ont peut-être pas toujours occupé leur orbite actuelle. Les mouvements anciens des géantes ont façonné les petits corps et leurs résonances.</p></div>
+          <div><h4>Les anneaux, comparés</h4><p>Jupiter, Saturne, Uranus et Neptune ont des anneaux, mais leur apparence, leur composition et leur durée de vie diffèrent.</p></div>
+          <div><h4>Les météorites : des échantillons gratuits</h4><p>Les météorites relient les laboratoires à la matière primitive du système. Elles complètent les échantillons rapportés par les missions spatiales.</p></div>
+          <div><h4>Le vivant comme indice planétaire</h4><p>La Terre est un cas d'étude pour interpréter les atmosphères d'exoplanètes, distinguer biosignatures et faux positifs, et poser la question de l'habitabilité.</p></div>
+        </div>
+        <h3>Questions ouvertes</h3>
+        <ul>
+          <li>Comment les planètes géantes se sont-elles formées et déplacées ?</li>
+          <li>Les océans d'Europe ou d'Encelade possèdent-ils les sources d'énergie nécessaires à une chimie complexe ?</li>
+          <li>Quelle part de l'eau terrestre vient des astéroïdes et des comètes ?</li>
+          <li>Pourquoi les géantes glacées sont-elles encore si peu explorées ?</li>
+          <li>Comment distinguer une signature biologique d'un processus géologique ou chimique ?</li>
+        </ul>
+        <p>Ces questions sont de bonnes pistes pour un deuxième volume ou des dossiers approfondis : l'histoire de la formation, la défense planétaire, les climats comparés, l'astrobiologie, les anneaux et les technologies d'exploration.</p>
+      </section>
+
+      <section class="book-section" id="glossaire">
+        <span class="chapter-number">Repères</span>
+        <h2>Petit glossaire</h2>
+        <div class="columns">
+          <div><h4>UA</h4><p>Unité astronomique, distance moyenne entre la Terre et le Soleil, environ 150 millions de kilomètres.</p></div>
+          <div><h4>Exoplanète</h4><p>Planète en orbite autour d'une étoile autre que le Soleil.</p></div>
+          <div><h4>Exosphère</h4><p>Enveloppe extrêmement ténue de particules liée à un corps; Mercure n'a pas d'atmosphère dense.</p></div>
+          <div><h4>Héliosphère</h4><p>Bulle formée par le vent solaire autour du Soleil et des planètes.</p></div>
+          <div><h4>Planète tellurique</h4><p>Monde principalement rocheux et métallique, comme Mercure, Vénus, la Terre et Mars.</p></div>
+          <div><h4>Résonance orbitale</h4><p>Rapport régulier entre les périodes orbitales de deux corps, qui peut stabiliser ou modeler leurs orbites.</p></div>
+          <div><h4>Sublimation</h4><p>Passage direct d'un solide à un gaz, sans étape liquide, comme la glace cométaire chauffée par le Soleil.</p></div>
+          <div><h4>Planète naine</h4><p>Corps presque rond qui orbite autour du Soleil, mais ne domine pas gravitationnellement son voisinage orbital.</p></div>
+        </div>
+      </section>
+
+      <footer class="endpaper">
+        <h2 id="credits">Crédits des images</h2>
+        <p>Les images sont reproduites localement (dossier <code>images/</code>), recadrées et redimensionnées pour la lecture à l'écran et l'impression, sans autre modification. Chacune reste soumise aux conditions de sa source :</p>
+        <ul class="sources">
+          <li><strong>NASA / JPL-Caltech :</strong> les images produites par la NASA ne sont en général pas soumises au droit d'auteur aux États-Unis et peuvent être réutilisées, y compris à des fins éducatives et commerciales, avec mention de la source. Elles ne doivent pas suggérer un soutien de la NASA, et le logo NASA n'est pas libre d'usage (<a href="https://www.nasa.gov/nasa-brand-center/images-and-media/">règles NASA</a>, <a href="https://www.jpl.nasa.gov/jpl-image-use-policy/">règles JPL</a>). Les crédits institutionnels associés (APL, SwRI, MSSS, SSI, USGS, DLR…) doivent être conservés.</li>
+          <li><strong>Kevin M. Gill (Juno) :</strong> traitement publié sous licence CC BY; citer « NASA/JPL-Caltech/SwRI/MSSS/Kevin M. Gill ».</li>
+          <li><strong>ESA/Webb :</strong> licence <a href="https://creativecommons.org/licenses/by/4.0/deed.fr">CC BY 4.0</a>; le crédit complet doit être reproduit.</li>
+          <li><strong>Hale-Bopp (Philipp Salzgeber) :</strong> licence <a href="https://creativecommons.org/licenses/by-sa/2.0/at/deed.fr">CC BY-SA 2.0 AT</a>; toute version modifiée de cette image doit être partagée sous la même licence.</li>
+        </ul>
+        <div class="table-wrap">
+          <table class="credits-table">
+            <thead><tr><th>Chapitre</th><th>Image</th><th>Crédit</th><th>Licence</th><th>Source</th></tr></thead>
+            <tbody>
+              <tr><td>Le Soleil</td><td>Le Soleil en ultraviolet extrême, SDO, 2025</td><td>NASA/GSFC/SDO</td><td>NASA</td><td><a href="https://images.nasa.gov/details/PIA26681">PIA26681</a></td></tr>
+              <tr><td>Mercure</td><td>Mosaïque globale, MESSENGER</td><td>NASA/JHUAPL/Carnegie Institution of Washington</td><td>NASA</td><td><a href="https://images.nasa.gov/details/PIA15162">PIA15162</a></td></tr>
+              <tr><td>Vénus</td><td>Vénus vue par Mariner 10 (retraitement 2020)</td><td>NASA/JPL-Caltech</td><td>NASA</td><td><a href="https://images.nasa.gov/details/PIA23791">PIA23791</a></td></tr>
+              <tr><td>Vénus</td><td>Vue globale radar, Magellan</td><td>NASA/JPL</td><td>NASA</td><td><a href="https://images.nasa.gov/details/PIA00104">PIA00104</a></td></tr>
+              <tr><td>La Terre</td><td>« La Bille bleue », Apollo 17, 1972</td><td>NASA</td><td>NASA</td><td><a href="https://images.nasa.gov/details/as17-148-22727">AS17-148-22727</a></td></tr>
+              <tr><td>Mars</td><td>Mars et Valles Marineris, mosaïque Viking</td><td>NASA/JPL/USGS</td><td>NASA</td><td><a href="https://images.nasa.gov/details/PIA00407">PIA00407</a></td></tr>
+              <tr><td>Mars</td><td>Curiosity au site Hutton, 2020</td><td>NASA/JPL-Caltech/MSSS</td><td>NASA</td><td><a href="https://images.nasa.gov/details/PIA23624">PIA23624</a></td></tr>
+              <tr><td>Astéroïdes</td><td>Cérès et le cratère Occator, Dawn</td><td>NASA/JPL-Caltech/UCLA/MPS/DLR/IDA</td><td>NASA</td><td><a href="https://images.nasa.gov/details/PIA21906">PIA21906</a></td></tr>
+              <tr><td>Jupiter</td><td>« Jupiter Marble », Juno, 2019</td><td>NASA/JPL-Caltech/SwRI/MSSS/Kevin M. Gill</td><td>CC BY</td><td><a href="https://images.nasa.gov/details/PIA22946">PIA22946</a></td></tr>
+              <tr><td>Jupiter</td><td>Hémisphère sud, Juno, 2018</td><td>NASA/JPL-Caltech/SwRI/MSSS/Kevin M. Gill</td><td>CC BY</td><td><a href="https://images.nasa.gov/details/PIA22425">PIA22425</a></td></tr>
+              <tr><td>Saturne</td><td>Portrait en couleurs naturelles, Cassini, 2004</td><td>NASA/JPL/Space Science Institute</td><td>NASA</td><td><a href="https://images.nasa.gov/details/PIA06193">PIA06193</a></td></tr>
+              <tr><td>Saturne</td><td>« Le jour où la Terre a souri », Cassini, 2013</td><td>NASA/JPL-Caltech/Space Science Institute</td><td>NASA</td><td><a href="https://images.nasa.gov/details/PIA17172">PIA17172</a></td></tr>
+              <tr><td>Uranus</td><td>Uranus, Voyager 2, 1986</td><td>NASA/JPL-Caltech</td><td>NASA</td><td><a href="https://images.nasa.gov/details/PIA18182">PIA18182</a></td></tr>
+              <tr><td>Uranus</td><td>Uranus et ses anneaux en infrarouge, JWST, 2023</td><td>NASA, ESA, CSA, STScI; traitement J. DePasquale (STScI)</td><td>CC BY 4.0</td><td><a href="https://esawebb.org/images/weic2310a/">weic2310a</a></td></tr>
+              <tr><td>Neptune</td><td>Neptune et la Grande Tache sombre, Voyager 2, 1989</td><td>NASA/JPL</td><td>NASA</td><td><a href="https://images.nasa.gov/details/PIA01492">PIA01492</a></td></tr>
+              <tr><td>Les lunes</td><td>La Lune, Galileo, 1992</td><td>NASA/JPL/USGS</td><td>NASA</td><td><a href="https://images.nasa.gov/details/PIA00405">PIA00405</a></td></tr>
+              <tr><td>Les lunes</td><td>Io, Galileo</td><td>NASA/JPL/University of Arizona</td><td>NASA</td><td><a href="https://images.nasa.gov/details/PIA02308">PIA02308</a></td></tr>
+              <tr><td>Les lunes</td><td>Europe, Galileo (retraitement 2014)</td><td>NASA/JPL-Caltech/SETI Institute</td><td>NASA</td><td><a href="https://images.nasa.gov/details/PIA19048">PIA19048</a></td></tr>
+              <tr><td>Les lunes</td><td>Ganymède, Juno, 2021</td><td>NASA/JPL-Caltech/SwRI/MSSS</td><td>NASA</td><td><a href="https://images.nasa.gov/details/PIA24681">PIA24681</a></td></tr>
+              <tr><td>Les lunes</td><td>Titan en infrarouge, Cassini, 2015</td><td>NASA/JPL/University of Arizona/University of Idaho</td><td>NASA</td><td><a href="https://images.nasa.gov/details/PIA20016">PIA20016</a></td></tr>
+              <tr><td>Les lunes</td><td>Panaches d'Encelade, Cassini, 2005</td><td>NASA/JPL/Space Science Institute</td><td>NASA</td><td><a href="https://images.nasa.gov/details/PIA07758">PIA07758</a></td></tr>
+              <tr><td>Les lunes</td><td>Triton, Voyager 2, 1989</td><td>NASA/JPL/USGS</td><td>NASA</td><td><a href="https://images.nasa.gov/details/PIA00317">PIA00317</a></td></tr>
+              <tr><td>Petits mondes</td><td>Pluton en couleurs accentuées, New Horizons, 2015</td><td>NASA/JHUAPL/Southwest Research Institute</td><td>NASA</td><td><a href="https://images.nasa.gov/details/PIA19952">PIA19952</a></td></tr>
+              <tr><td>Comètes</td><td>La comète Hale-Bopp, 29 mars 1997</td><td>Philipp Salzgeber</td><td>CC BY-SA 2.0 AT</td><td><a href="https://commons.wikimedia.org/wiki/File:Comet-Hale-Bopp-29-03-1997_hires_adj.jpg">Wikimedia Commons</a></td></tr>
+              <tr><td>Comètes</td><td>Échelle du Système solaire et Voyager 2</td><td>NASA/JPL-Caltech</td><td>NASA</td><td><a href="https://images.nasa.gov/details/PIA22921">PIA22921</a></td></tr>
+              <tr><td>Comètes</td><td>Le nuage d'Oort (illustration)</td><td>NASA</td><td>NASA</td><td><a href="https://science.nasa.gov/solar-system/oort-cloud/">NASA Science</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2>Ressources</h2>
+        <ul class="sources">
+          <li><a href="https://images.nasa.gov/">NASA Images — bibliothèque multimédia</a></li>
+          <li><a href="https://science.nasa.gov/solar-system/">NASA Solar System Exploration</a></li>
+          <li><a href="https://science.nasa.gov/solar-system/planets/">NASA — planètes</a></li>
+          <li><a href="https://science.nasa.gov/solar-system/moons/">NASA — lunes</a></li>
+          <li><a href="https://science.nasa.gov/solar-system/asteroids/">NASA — astéroïdes et petits corps</a></li>
+          <li><a href="https://science.nasa.gov/solar-system/comets/">NASA — comètes</a></li>
+          <li><a href="https://science.nasa.gov/solar-system/solar-system-facts/">NASA — repères sur le Système solaire</a></li>
+          <li><a href="https://esawebb.org/images/">ESA/Webb — images du télescope James Webb</a></li>
+          <li><a href="https://photojournal.jpl.nasa.gov/">NASA/JPL Photojournal</a></li>
+        </ul>
+        <p>Contenu de vulgarisation : les valeurs sont arrondies et susceptibles d'évoluer avec les découvertes. Les nombres de lunes sont indiqués comme ordres de grandeur, car de nouveaux satellites sont régulièrement confirmés.</p>
+        <p>Fin du voyage — et début de la prochaine question.</p>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
