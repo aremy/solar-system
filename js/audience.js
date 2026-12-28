@@ -3,7 +3,7 @@
 //   - le choix est redemandé après six mois et peut être retiré à tout moment.
 (() => {
   // Identifiant du flux GA4 (« G-… »). Vide : aucune mesure, et aucun bandeau.
-  const ID = 'G-J273SWPCGX'
+  const ID = 'G-VG0DMQCCRQ'
   // Ailleurs que sur le site publié, les événements restent dans window.dataLayer : rien ne part chez Google.
   const EN_LIGNE = location.hostname === 'aremy.github.io'
   const CLE = 'systeme-solaire-audience', SIX_MOIS = 182 * 864e5, TREIZE_MOIS = 395 * 86400
