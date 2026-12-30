@@ -75,7 +75,7 @@ Toute nouvelle donnée envoyée doit être ajoutée à la section « Confidentia
 
 ## GitHub Pages
 
-Le site est servi depuis la branche `gh-pages`, que le workflow réécrit à chaque publication : ne la modifiez pas à la main. Le réglage correspondant est **Settings → Pages → Deploy from a branch → `gh-pages` / (root)**.
+Le workflow publie le site directement, sans branche intermédiaire. Le réglage correspondant est **Settings → Pages → Source : GitHub Actions**.
 
 ## Crédits et licences
 
